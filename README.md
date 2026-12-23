@@ -7,7 +7,7 @@
 # About This Fork (Non-AVX / SSE4.2 Support)
 
 > [!IMPORTANT]
-> **This is an unofficial community fork of [open-goal/jak-project](https://github.com)** designed to run on **older x86-64 CPUs that do not support AVX/AVX2** (minimum requirement: **SSE4.2**).
+> **This is an unofficial community fork of [open-goal/jak-project](https://github.com/open-goal/jak-project)** designed to run on **older x86-64 CPUs that do not support AVX/AVX2** (minimum requirement: **SSE4.2**).
 >
 > For the graphical installer and automatic version downloader without the AVX CPU lock, check out the companion launcher repository: **[Theo56785/launcher-non-avx](https://github.com)**.
 >
