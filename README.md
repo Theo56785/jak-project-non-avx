@@ -11,7 +11,7 @@
 >
 > For the graphical installer and automatic version downloader without the AVX CPU lock, check out the companion launcher repository: **[Theo56785/launcher-non-avx](https://github.com)**.
 >
-> **Please do NOT open bug reports or support requests for this fork in the official OpenGOAL Discord or upstream GitHub repository.** If you encounter issues specific to this Non-AVX build, please report them in this repository's [Issues](https://github.com) tab.
+> **Please do NOT open bug reports or support requests for this fork in the official OpenGOAL Discord or upstream GitHub repository.** If you encounter issues specific to this Non-AVX build, please report them in this repository's [Issues](https://github.com/Theo56785/jak-project-non-avx/issues) tab.
 
 ## What Changed in This Fork?
 
@@ -54,7 +54,7 @@ To accelerate the refactoring of ~70 x86-64 VEX/AVX emitter functions into legac
 
 # Quick Start (End Users)
 
-1. **Recommended:** Download the Non-AVX Launcher from **[Theo56785/launcher-non-avx](https://github.com)**, or grab the standalone engine binaries (`gk.exe`, `goalc.exe`, `extractor.exe`, and required DLLs) directly from the [Releases](https://github.com) page.
+1. **Recommended:** Download the Non-AVX Launcher from **[Theo56785/launcher-non-avx](https://github.com)**, or grab the standalone engine binaries (`gk.exe`, `goalc.exe`, `extractor.exe`, and required DLLs) directly from the [Releases](https://github.com/Theo56785/jak-project-non-avx/releases) page.
 2. If running standalone from the command line, extract and compile your legally obtained PS2 ISO:
    ```cmd
    extractor.exe -f "path\(\to\your\game.\)iso" -g jak3 -e -d -c
@@ -81,9 +81,6 @@ The project's goal is to port the original trilogy (Jak 1 -> Jak 3) to PC. Over 
 - **Jak 1:** Complete and playable on Non-AVX (SSE4.2) CPUs.
 - **Jak 2:** Playable on Non-AVX (SSE4.2) CPUs (matches upstream beta status).
 - **Jak 3:** Verified booting and running on Non-AVX (SSE4.2) CPUs (matches upstream progress).
-
-![](./docs/img/promosmall1.png)
-![](./docs/img/promosmall2.png)
 
 ## Methodology
 
