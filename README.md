@@ -22,7 +22,6 @@ This fork removes all AVX/VEX dependencies across the entire stack:
 - **Compiler & Runtime Build Flags:** Replaced `-mavx` / `-mavx2` flags with `-msse4.2` across CMake configurations and disabled AVX/AVX2 runtime CPU dispatch.
 - **C++ SIMD Paths:** Replaced AVX2 intrinsics in the software sky renderer (`SkyBlendCPU`) with SSE4.2 equivalents.
 - **GOAL x86-64 Code Emitter (`goalc`):** Rewrote ~70 VEX-encoded 3-operand instructions (`C4`/`C5` prefixes) into legacy 2-operand SSE instructions (`0F`/`66 0F`/`F2 0F`/`F3 0F`), handling non-commutative operands, RIP-relative addressing, and stack alignment safely.
-- **Companion Launcher:** Available at **[launcher-non-avx](https://github.com)** with the AVX CPU check removed and release fetching pointed to this repository.
 - **Verified Hardware:** Tested and verified running natively on an **Intel Core i5-650 (Clarkdale, 2010 — SSE4.2, no AVX)** + **AMD Radeon RX 550** on Windows 11.
 
 ## Supported CPUs
@@ -43,7 +42,6 @@ Any x86-64 processor with **SSE4.2** support, including:
 
 For general setup guides and upstream documentation, you can refer to the official OpenGOAL resources:
 
-- Official Setup Video Guide: https://youtu.be
 - Official Documentation & FAQ: https://opengoal.dev
 
 ## Transparency Note
@@ -54,13 +52,12 @@ To accelerate the refactoring of ~70 x86-64 VEX/AVX emitter functions into legac
 
 # Quick Start (End Users)
 
-1. **Recommended:** Download the Non-AVX Launcher from **[Theo56785/launcher-non-avx](https://github.com)**, or grab the standalone engine binaries (`gk.exe`, `goalc.exe`, `extractor.exe`, and required DLLs) directly from the [Releases](https://github.com/Theo56785/jak-project-non-avx/releases) page.
-2. If running standalone from the command line, extract and compile your legally obtained PS2 ISO:
+1. If running standalone from the command line, extract and compile your legally obtained PS2 ISO:
    ```cmd
    extractor.exe -f "path\(\to\your\game.\)iso" -g jak3 -e -d -c
    ```
    *(Replace `jak3` with `jak1` or `jak2` depending on your ISO.)*
-3. Launch the game:
+2. Launch the game:
    ```cmd
    gk.exe -g jak3
    ```
