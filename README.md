@@ -31,7 +31,7 @@ Any x86-64 processor with **SSE4.2** support, including:
 - Intel Core i3 / i5 / i7 1st Generation (*Nehalem* / *Clarkdale* / *Lynnfield* / *Arrandale*, e.g., i5-650, i7-860, i7-920)
 - Intel Xeon 5500 / 5600 series (*Westmere*, e.g., X5650, X5675)
 - Intel Pentium / Celeron processors without AVX (*Sandy Bridge* through *Comet Lake* Celeron/Pentium lines)
-- AMD Phenom II / Athlon II / FX (*Bulldozer*/*Piledriver* without full AVX2)
+- AMD FX / A-Series APUs (*Bulldozer*/*Piledriver* without AVX2)
 
 ---
 
